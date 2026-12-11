@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "uniqueVisits": 34,
+  "uniqueClones": 41,
+  "conversionRate": 120.59,
+  "stars": 18,
+  "forks": 0,
+  "issuesOpenedThisWeek": 0,
+  "externalPrsThisWeek": 0,
+  "topReferrers": [
+    {
+      "referrer": "github.com",
+      "uniques": 5
+    },
+    {
+      "referrer": "Google",
+      "uniques": 2
+    },
+    {
+      "referrer": "DuckDuckGo",
+      "uniques": 1
+    },
+    {
+      "referrer": "docs.brightsign.biz",
+      "uniques": 1
+    }
+  ],
+  "topPaths": [
+    {
+      "path": "/BrightDevelopers/BrightDev",
+      "uniques": 16
+    },
+    {
+      "path": "/BrightDevelopers/BrightDev/tree/main/migration-guides/electron",
+      "uniques": 7
+    },
+    {
+      "path": "/BrightDevelopers/BrightDev/tree/main/migration-guides/progressive-web-app",
+      "uniques": 2
+    },
+    {
+      "path": "/BrightDevelopers/BrightDev/blob/main/README.md",
+      "uniques": 9
+    },
+    {
+      "path": "/BrightDevelopers/BrightDev/blob/main/examples/hello-brightsign",
+      "uniques": 6
+    }
+  ]
+}
